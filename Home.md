@@ -18,7 +18,7 @@ geocoded_dataframe = geocoder.geocode_df()
 ```
 
 Returns the original dataframe with the following new columns appended to it:
-* **matched_address** - The address where the matched location actually resides based on the information of the matched candidate. For example, an input address of 123 Main St N is matched to a candidate with the suffix direction NW, and all other components matched correctly. The matched_address field contains 123 Main St NW as the actual address that was matched.
+* **matched_address** - The address where the matched location actually resides based on the information of the matched candidate. For example, an input address of 123 Main St N is matched to a candidate with the suffix direction NW, and all other components matched correctly. The **matched_address** field contains 123 Main St NW as the actual address that was matched.
 * **matched_address_score** - The match score of the candidate to which the address was matched. The score can be in a range of 0 to 100, where 100 indicates the candidate is a perfect match.
 * **SAM_ID** - Street Address Management ID. The SAM_ID is a unique id for Boston locations used for internal procedures.
 * **location_x** - The primary x-coordinate of the matched address in the spatial reference of the locator. The x-coordinate is returned in spatial reference WGS84 (WKID 4326) by the World Geocoding Service.
