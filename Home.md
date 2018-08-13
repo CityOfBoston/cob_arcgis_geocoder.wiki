@@ -22,8 +22,8 @@ geocoded_dataframe = geocoder.geocode_df()
 
 **Example:**
 
-```python
-python geocode.py "C:\Users\UserName\Desktop\address_list.csv" "address_column"
+```
+python geocode.py C:\Users\UserName\Desktop\address_list.csv address_column
 ```
 
 ***
