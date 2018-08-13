@@ -1,7 +1,14 @@
 # Welcome to the City of Boston's Arcgis Geocoder wiki!
 This repository contains a python package for use in python programs as well as a script which can be run via a command line interface. Both are python wrappers around the arcgis geocoder built for Boston. 
 
-More information about this geocoder can be found [here](https://awsgeo.boston.gov/arcgis/rest/services/Locators/Boston_Composite_Prod/GeocodeServer).
+More information about the City of Boston Arcgis Geocoder can be found [here](https://awsgeo.boston.gov/arcgis/rest/services/Locators/Boston_Composite_Prod/GeocodeServer).
+
+## Running the script:
+> python geocode.py <path_to_csv> <address_column>
+
+**Example:**
+
+`python geocode.py C:\Users\UserName\Desktop\address_list.csv address_column`
 
 ***
 
