@@ -8,9 +8,14 @@ The cob_arcgis_geocoder module takes as parameters a Pandas dataframe containing
 
 **Example:**
 
-`geocoder = CobArcGISGeocoder(dataframe, "address_column")`
+```
+# import custom geocoder module for COB
+from cob_arcgis_geocoder.geocode import CobArcGISGeocoder
 
-`geocoded_dataframe = geocoder.geocode_df()`
+geocoder = CobArcGISGeocoder(dataframe, "address_column")
+
+geocoded_dataframe = geocoder.geocode_df()
+```
 
 ## Running the script:
 > python geocode.py <path_to_csv> <address_column>
