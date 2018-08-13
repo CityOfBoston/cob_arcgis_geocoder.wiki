@@ -1,1 +1,1 @@
-[Using the module](using-the-module)
+[Using the module](#using-the-module)
