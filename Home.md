@@ -8,7 +8,7 @@ The cob_arcgis_geocoder module takes as parameters a Pandas dataframe containing
 
 **Example:**
 
-```
+```python
 # import custom geocoder module for COB
 from cob_arcgis_geocoder.geocode import CobArcGISGeocoder
 
