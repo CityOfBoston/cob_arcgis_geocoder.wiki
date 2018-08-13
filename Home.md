@@ -29,7 +29,7 @@ Returns the original dataframe with the following new columns appended to it:
 **_Note:_**
 > The Loc_name field is used internally by ArcGIS software and is not intended for use by client applications.
 
-[**Data Dictionary Source**](http://pro.arcgis.com/en/pro-app/help/data/geocoding/about-geocoding-a-table-of-addresses.htm)
+### [Data Dictionary Source](http://pro.arcgis.com/en/pro-app/help/data/geocoding/about-geocoding-a-table-of-addresses.htm)
 
 ## Running the script:
 `python geocode.py <path_to_csv> <address_column>`
