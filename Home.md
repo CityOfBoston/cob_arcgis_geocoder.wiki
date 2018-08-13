@@ -3,6 +3,15 @@ This repository contains a python package for use in python programs as well as 
 
 More information about the City of Boston Arcgis Geocoder can be found [here](https://awsgeo.boston.gov/arcgis/rest/services/Locators/Boston_Composite_Prod/GeocodeServer).
 
+## Using the module:
+The cob_arcgis_geocoder module takes as parameters a Pandas dataframe containing an address column and the name of the column you want to geocode. The address column should contain the entire address you wish to geocode, not just the street name.
+
+**Example:**
+
+`geocoder = CobArcGISGeocoder(dataframe, "address_column")`
+
+`geocoded_dataframe = geocoder.geocode_df()`
+
 ## Running the script:
 > python geocode.py <path_to_csv> <address_column>
 
